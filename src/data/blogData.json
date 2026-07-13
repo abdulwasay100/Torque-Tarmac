@@ -1,0 +1,162 @@
+{
+  "site": {
+    "title": "Torque & Tarmac",
+    "tagline": "For drivers who live for the road",
+    "about": "Torque & Tarmac is your destination for in-depth automotive journalism. From supercar reviews and classic restorations to electric vehicle breakthroughs and motorsport analysis, we cover the machines and stories that fuel the passion of car enthusiasts worldwide.",
+    "mission": "We believe every car has a story worth telling. Our team of writers, photographers, and gearheads brings you honest reviews, technical deep-dives, and the culture that surrounds the automotive world.",
+    "team": [
+      {
+        "name": "Marco Rossi",
+        "role": "Editor-in-Chief",
+        "bio": "Former F1 correspondent with 15 years covering European motorsport."
+      },
+      {
+        "name": "Sarah Chen",
+        "role": "EV Specialist",
+        "bio": "Engineer turned journalist, focused on the electric revolution."
+      },
+      {
+        "name": "James Whitfield",
+        "role": "Classic Car Editor",
+        "bio": "Restoration expert and historian of automotive golden eras."
+      }
+    ],
+    "contact": {
+      "email": "hello@torqueandtarmac.com",
+      "phone": "+1 (555) 123-4567",
+      "address": "123 Motorway Lane, Detroit, MI 48201"
+    }
+  },
+  "categories": [
+    {
+      "id": "supercars",
+      "name": "Supercars",
+      "description": "Exotic performance machines pushing the limits of engineering",
+      "image": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80"
+    },
+    {
+      "id": "classics",
+      "name": "Classics",
+      "description": "Timeless automotive icons that defined generations",
+      "image": "https://images.unsplash.com/photo-1494976388531-d1058498cdd5?w=800&q=80"
+    },
+    {
+      "id": "ev",
+      "name": "Electric",
+      "description": "The future of driving — silent, swift, and sustainable",
+      "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800&q=80"
+    },
+    {
+      "id": "motorsport",
+      "name": "Motorsport",
+      "description": "Racing news, analysis, and behind-the-scenes coverage",
+      "image": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&q=80"
+    }
+  ],
+  "posts": [
+    {
+      "id": "ferrari-296-gtb-review",
+      "title": "Ferrari 296 GTB: Hybrid Revolution",
+      "slug": "ferrari-296-gtb-review",
+      "category": "supercars",
+      "author": "Marco Rossi",
+      "date": "2026-03-15",
+      "excerpt": "Ferrari's V6 hybrid redefines what a supercar can be — blistering performance meets everyday usability.",
+      "image": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=1200&q=80",
+      "featured": true,
+      "tags": ["ferrari", "hybrid", "review"],
+      "content": "The Ferrari 296 GTB represents a seismic shift in Maranello's philosophy. Gone is the naturally aspirated V8 that defined the 488 and F8 — in its place, a twin-turbo V6 paired with a plug-in hybrid system delivering 819 horsepower.\n\nOn the road, the 296 is nothing short of extraordinary. The electric motor fills in torque gaps instantly, making the car feel impossibly responsive from any RPM. Switch to Qualifying mode and the V6 howls with a ferocity that silences any purist complaints about cylinder count.\n\nThe chassis is equally impressive. Ferrari's latest Side Slip Control system lets you dance on the edge of grip with confidence, while the brake-by-wire system offers phenomenal stopping power. This isn't just a fast car — it's a technical masterpiece that happens to be devastatingly quick."
+    },
+    {
+      "id": "porsche-911-gt3-touring",
+      "title": "Porsche 911 GT3 Touring: Purist Perfection",
+      "slug": "porsche-911-gt3-touring",
+      "category": "supercars",
+      "author": "Marco Rossi",
+      "date": "2026-02-28",
+      "excerpt": "No wing, no compromise. The GT3 Touring proves that less can indeed be more.",
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=80",
+      "featured": true,
+      "tags": ["porsche", "911", "review"],
+      "content": "The Porsche 911 GT3 Touring strips away the aero package of its winged sibling, leaving a silhouette that's both understated and unmistakably purposeful. Under the rear decklid sits the same 4.0-liter flat-six, screaming to 9,000 RPM with mechanical symphony.\n\nThis is the 911 for drivers who understand that the best aerodynamic device is a skilled pair of hands. The Touring rides slightly softer, the steering is pure analog feedback, and every input is met with precision that borders on telepathy.\n\nIn a world obsessed with lap times and wing angles, the GT3 Touring is a love letter to driving purity."
+    },
+    {
+      "id": "mustang-boss-429-restoration",
+      "title": "Restoring a 1969 Mustang Boss 429",
+      "slug": "mustang-boss-429-restoration",
+      "category": "classics",
+      "author": "James Whitfield",
+      "date": "2026-02-10",
+      "excerpt": "An 18-month journey bringing one of only 859 Boss 429 Mustangs back to concours condition.",
+      "image": "https://images.unsplash.com/photo-1584345604796-6fc5dd9c1a63?w=1200&q=80",
+      "featured": false,
+      "tags": ["ford", "mustang", "restoration"],
+      "content": "When this 1969 Boss 429 arrived in our shop, it had spent three decades in a barn in rural Ohio. The Hemi-headed 429 cubic inch V8 was seized, the body showed decades of surface rust, but the bones were solid.\n\nRestoration began with a complete teardown. Every panel was media-blasted, every component catalogued. Sourcing original Boss 429 parts proved the greatest challenge — the magnesium valve covers alone took four months to locate.\n\nEighteen months later, the car emerged in its original Candyapple Red, the 375-horsepower engine breathing freely for the first time in forty years. Some cars are worth saving. The Boss 429 is one of them."
+    },
+    {
+      "id": "tesla-model-s-plaid-track",
+      "title": "Tesla Model S Plaid on Track: EV Performance Redefined",
+      "slug": "tesla-model-s-plaid-track",
+      "category": "ev",
+      "author": "Sarah Chen",
+      "date": "2026-01-22",
+      "excerpt": "1,020 horsepower, 0-60 in 1.99 seconds — we take the Plaid to the circuit to see if the numbers tell the whole story.",
+      "image": "https://images.unsplash.com/photo-1617788138017-80ad40651399?w=1200&q=80",
+      "featured": true,
+      "tags": ["tesla", "electric", "track-test"],
+      "content": "The Tesla Model S Plaid's acceleration figures are so absurd they feel fictional. Pin the throttle and the world compresses — 0-60 mph in under two seconds is a sensation no internal combustion engine can replicate.\n\nOn track, the story is more nuanced. The Plaid's prodigious straight-line speed is undeniable, but repeated hard laps reveal thermal management challenges. The brakes, upgraded from earlier models, still work overtime to shed speed from a 4,800-pound sedan.\n\nYet there's something thrilling about the Plaid's single-minded focus on speed. The yoke steering is controversial, the infotainment is overwhelming, but when you launch off the line, none of that matters. The future is fast."
+    },
+    {
+      "id": "rivian-r1t-adventure",
+      "title": "Rivian R1T: The Electric Adventure Truck",
+      "slug": "rivian-r1t-adventure",
+      "category": "ev",
+      "author": "Sarah Chen",
+      "date": "2026-01-05",
+      "excerpt": "Can an electric truck handle real off-road adventure? We spent a week in Moab to find out.",
+      "image": "https://images.unsplash.com/photo-1633695242456-1c0b0b0b0b0b?w=1200&q=80",
+      "featured": false,
+      "tags": ["rivian", "truck", "off-road"],
+      "content": "The Rivian R1T challenges every assumption about what a truck should be. Four electric motors — one per wheel — deliver torque vectoring that would make a supercar jealous. In Moab's legendary terrain, the R1T climbed obstacles that would stop lesser vehicles.\n\nThe gear tunnel, a storage compartment between cab and bed, proved endlessly useful for recovery gear. Camp mode kept the cabin comfortable during cold desert nights while the battery barely noticed.\n\nRange anxiety remains real on remote trails without charging infrastructure, but for the adventure-minded driver willing to plan ahead, the R1T opens possibilities no gas truck can match."
+    },
+    {
+      "id": "f1-2026-regulations",
+      "title": "F1 2026 Regulations: What Fans Need to Know",
+      "slug": "f1-2026-regulations",
+      "category": "motorsport",
+      "author": "Marco Rossi",
+      "date": "2025-12-18",
+      "excerpt": "Smaller cars, more electric power, and closer racing — the biggest rule changes in a generation arrive next season.",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80",
+      "featured": false,
+      "tags": ["f1", "regulations", "2026"],
+      "content": "The 2026 Formula 1 regulations represent the most significant technical overhaul since the hybrid era began. Cars will be 30kg lighter and 200mm narrower, designed to improve racing in traffic.\n\nPower units will shift to an even split between internal combustion and electric power, with drivers deploying up to 350kW from the MGU-K. Active aerodynamics return, allowing cars to switch between low-drag and high-downforce configurations on straights and corners.\n\nTeams are already voicing concerns about development costs, but the FIA insists the changes will produce closer, more exciting racing. One thing is certain: 2026 will look and sound different from anything we've seen before."
+    },
+    {
+      "id": "le-mans-2025-recap",
+      "title": "Le Mans 2025: A Race for the Ages",
+      "slug": "le-mans-2025-recap",
+      "category": "motorsport",
+      "author": "Marco Rossi",
+      "date": "2025-11-30",
+      "excerpt": "Rain, drama, and a photo finish — the 93rd running of Le Mans delivered everything endurance racing promises.",
+      "image": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1200&q=80",
+      "featured": false,
+      "tags": ["le-mans", "endurance", "recap"],
+      "content": "The 2025 24 Hours of Le Mans will be remembered as one of the greatest endurance races in history. Torrential rain in the early hours decimated the field, leaving only three hypercars on the lead lap by dawn.\n\nWhat followed was six hours of relentless pressure. Pit strategy, safety car timing, and driver changes all played their part in a battle that came down to the final lap. The winning car crossed the line just 0.8 seconds ahead of its rival — the closest finish at Le Mans in over a decade.\n\nEndurance racing at its finest. If you weren't watching, you missed motorsport at its absolute peak."
+    },
+    {
+      "id": "jaguar-e-type-reborn",
+      "title": "Jaguar E-Type: The Most Beautiful Car Ever Made?",
+      "slug": "jaguar-e-type-reborn",
+      "category": "classics",
+      "author": "James Whitfield",
+      "date": "2025-11-12",
+      "excerpt": "Enzo Ferrari called it the most beautiful car ever made. Six decades later, the E-Type still captivates.",
+      "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1200&q=80",
+      "featured": false,
+      "tags": ["jaguar", "e-type", "classic"],
+      "content": "When Jaguar unveiled the E-Type at the 1961 Geneva Motor Show, the world stopped. Here was a car that looked like nothing else — long bonnet, curves that seemed sculpted by wind itself, and a price that undercut its competitors dramatically.\n\nThe Series 1 cars, particularly the 3.8-liter examples, remain the most sought-after. Values have soared past $300,000 for exceptional specimens, yet the driving experience is approachable and charming.\n\nWe spent a week with a meticulously restored 1964 Series 1 roadster. The straight-six sings, the steering is heavy by modern standards but communicative, and everywhere you go, people stop and stare. Beauty, it turns out, is timeless."
+    }
+  ]
+}
